@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Cranberry Blue Nitrile Examination Gloves",
+    "brand": "Cranberry",
+    "sku": "DEMO-GLOVE-001",
+    "category_hierarchy": [
+      "Demo"
+    ],
+    "url": "http://127.0.0.1:8765/product/demo-gloves",
+    "price": 19.99,
+    "currency": "USD",
+    "unit_pack_size": "boxes of 100 gloves",
+    "availability": "In stock",
+    "description": "Powder-free nitrile examination gloves with textured fingertips for reliable grip.",
+    "specifications": {
+      "Color": "Blue",
+      "Material": "Nitrile",
+      "Size": "Medium"
+    },
+    "image_urls": [
+      "http://127.0.0.1:8765/assets/demo-glove.jpg"
+    ],
+    "alternative_products": [],
+    "source_url": "http://127.0.0.1:8765/product/demo-gloves",
+    "extraction_method": "gemini-fallback",
+    "extracted_at": "2026-08-17T23:16:38.450419Z",
+    "raw_data": {
+      "name": "Cranberry Blue Nitrile Examination Gloves",
+      "brand": "Cranberry",
+      "sku": "DEMO-GLOVE-001",
+      "url": "http://127.0.0.1:8765/product/demo-gloves",
+      "price": 19.99,
+      "currency": "USD",
+      "unit_pack_size": "boxes of 100 gloves",
+      "availability": "In stock",
+      "description": "Powder-free nitrile examination gloves with textured fingertips for reliable grip.",
+      "specifications": {
+        "Color": "Blue",
+        "Material": "Nitrile",
+        "Size": "Medium"
+      },
+      "image_urls": [
+        "http://127.0.0.1:8765/assets/demo-glove.jpg"
+      ],
+      "alternative_products": [],
+      "source_url": "http://127.0.0.1:8765/product/demo-gloves",
+      "extraction_method": "gemini-fallback"
+    }
+  }
+]

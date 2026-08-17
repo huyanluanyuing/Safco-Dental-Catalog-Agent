@@ -1,0 +1,1067 @@
+[
+  {
+    "name": "Crave",
+    "brand": "Cranberry",
+    "sku": "DRCCA",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/crave-trade#product",
+    "price": 24.49,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcca_2.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955678Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/crave-trade#product",
+      "name": "Crave",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcca_2.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "DRCCA",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cranberry"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/crave-trade",
+        "price": "24.49",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4,
+        "reviewCount": 1
+      },
+      "url": "https://www.safcodental.com/product/crave-trade#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Bio Nitrile",
+    "brand": "Cranberry",
+    "sku": "DRCDG",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/bio-nitrile-sup-reg-sup#product",
+    "price": 29.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcdg.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956023Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/bio-nitrile-sup-reg-sup#product",
+      "name": "Bio Nitrile",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcdg.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "DRCDG",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cranberry"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/bio-nitrile-sup-reg-sup",
+        "price": "29.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "url": "https://www.safcodental.com/product/bio-nitrile-sup-reg-sup#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "GloveUp",
+    "brand": "Dash",
+    "sku": "DRCDH",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/gloveup-sup-reg-sup#product",
+    "price": 38.49,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcdh.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955975Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/gloveup-sup-reg-sup#product",
+      "name": "GloveUp",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcdh.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "DRCDH",
+      "brand": {
+        "@type": "Brand",
+        "name": "Dash"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/gloveup-sup-reg-sup",
+        "price": "38.49",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 5,
+        "reviewCount": 1
+      },
+      "url": "https://www.safcodental.com/product/gloveup-sup-reg-sup#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Black Maxx Thin with Glide Assist Technology",
+    "brand": "Dash",
+    "sku": "DRCDI",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/black-maxx-sup-reg-sup#product",
+    "price": 28.49,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": "Powder-free black nitrile exam gloves with Glide Assist Technology for easy donning on damp hands.",
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcdi.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955929Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/black-maxx-sup-reg-sup#product",
+      "name": "Black Maxx Thin with Glide Assist Technology",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcdi.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "Powder-free black nitrile exam gloves with Glide Assist Technology for easy donning on damp hands.",
+      "sku": "DRCDI",
+      "brand": {
+        "@type": "Brand",
+        "name": "Dash"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/black-maxx-sup-reg-sup",
+        "price": "28.49",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "url": "https://www.safcodental.com/product/black-maxx-sup-reg-sup#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Safco Nitrilex Soothe",
+    "brand": "Safco",
+    "sku": "DRCDJ",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/safco-nitrilex-soothe#product",
+    "price": 15.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcdj.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955877Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/safco-nitrilex-soothe#product",
+      "name": "Safco Nitrilex Soothe",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcdj.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "DRCDJ",
+      "brand": {
+        "@type": "Brand",
+        "name": "Safco"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/safco-nitrilex-soothe",
+        "price": "15.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "url": "https://www.safcodental.com/product/safco-nitrilex-soothe#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Alasta PRO with Glide Assist Technology",
+    "brand": "Dash",
+    "sku": "DRCDK",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/alasta-pro#product",
+    "price": 28.49,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": "Alasta\u00ae PRO nitrile dental gloves feature Glide Assist\u2122 technology for easy donning, even with damp hands. Soft Fit\u2122 provides comfort and dexterity, while the medical blue color, fentanyl-tested, and chemo-approved design offers reliable protection.",
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcdk.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955756Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/alasta-pro#product",
+      "name": "Alasta PRO with Glide Assist Technology",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcdk.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "Alasta\u00ae PRO nitrile dental gloves feature Glide Assist\u2122 technology for easy donning, even with damp hands. Soft Fit\u2122 provides comfort and dexterity, while the medical blue color, fentanyl-tested, and chemo-approved design offers reliable protection.",
+      "sku": "DRCDK",
+      "brand": {
+        "@type": "Brand",
+        "name": "Dash"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/alasta-pro",
+        "price": "28.49",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "url": "https://www.safcodental.com/product/alasta-pro#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Halyard Black Nitrile",
+    "brand": "Halyard",
+    "sku": "DRCDL",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/halyard-black-nitrile#product",
+    "price": 9.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": "HALYARD* Black Nitrile Exam Gloves deliver dependable protection and professional performance for dental professionals. Perfect for clinical and hygiene procedures, these nitrile gloves provide excellent tactile sensitivity and a secure grip with textured fingertips for confident instrument handling. The sleek black color conceals stains, maintaining a clean, modern look in any dental setting. Each box contains 100 gloves in a SMARTPULL* Dispenser designed to reduce waste, improve efficiency, and save valuable operatory space.",
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/d/r/drcdl.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955823Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/halyard-black-nitrile#product",
+      "name": "Halyard Black Nitrile",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/d/r/drcdl.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "HALYARD* Black Nitrile Exam Gloves deliver dependable protection and professional performance for dental professionals. Perfect for clinical and hygiene procedures, these nitrile gloves provide excellent tactile sensitivity and a secure grip with textured fingertips for confident instrument handling. The sleek black color conceals stains, maintaining a clean, modern look in any dental setting. Each box contains 100 gloves in a SMARTPULL* Dispenser designed to reduce waste, improve efficiency, and save valuable operatory space.",
+      "sku": "DRCDL",
+      "brand": {
+        "@type": "Brand",
+        "name": "Halyard"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/halyard-black-nitrile",
+        "price": "9.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "url": "https://www.safcodental.com/product/halyard-black-nitrile#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Compac Nitrile Gloves",
+    "brand": "Cranberry",
+    "sku": "DRCDM",
+    "category_hierarchy": [
+      "Gloves"
+    ],
+    "url": "https://www.safcodental.com/product/compac-nitrile#product",
+    "price": 8.49,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": "Compac\u2122 By The Cuff\u00ae Nitrile Powder Free Exam Gloves feature innovative dispensing technology designed to reduce cross-contamination, minimize glove waste, and improve operatory efficiency.",
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/c/r/cranberry-compac-nitrile-front-facing-100-box_1.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/gloves",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.955591Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/compac-nitrile#product",
+      "name": "Compac Nitrile Gloves",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/c/r/cranberry-compac-nitrile-front-facing-100-box_1.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "Compac\u2122 By The Cuff\u00ae Nitrile Powder Free Exam Gloves feature innovative dispensing technology designed to reduce cross-contamination, minimize glove waste, and improve operatory efficiency.",
+      "sku": "DRCDM",
+      "brand": {
+        "@type": "Brand",
+        "name": "Cranberry"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/compac-nitrile",
+        "price": "8.49",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Dental Exam Gloves",
+      "url": "https://www.safcodental.com/product/compac-nitrile#product",
+      "source_url": "https://www.safcodental.com/catalog/gloves",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Safety Scalpels",
+    "brand": "Integra Miltex",
+    "sku": "PFLVZ",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/safety-scalpels#product",
+    "price": 38.49,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pflvz.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956365Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/safety-scalpels#product",
+      "name": "Safety Scalpels",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pflvz.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFLVZ",
+      "brand": {
+        "@type": "Brand",
+        "name": "Integra Miltex"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/safety-scalpels",
+        "price": "38.49",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "url": "https://www.safcodental.com/product/safety-scalpels#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Soft Tissue Trimmer",
+    "brand": "Kerr Rotary",
+    "sku": "PFLWH",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/soft-tissue-trimmer#product",
+    "price": 144.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pflwh.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956277Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/soft-tissue-trimmer#product",
+      "name": "Soft Tissue Trimmer",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pflwh.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFLWH",
+      "brand": {
+        "@type": "Brand",
+        "name": "Kerr Rotary"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/soft-tissue-trimmer",
+        "price": "144.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "url": "https://www.safcodental.com/product/soft-tissue-trimmer#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Myco Medical Glassvan Scalpel Blades",
+    "brand": "Myco Medical",
+    "sku": "PFLWR",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/myco-medical-nbsp-glassvan-reg-scalpel-blades#product",
+    "price": 24.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pflwr.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956184Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/myco-medical-nbsp-glassvan-reg-scalpel-blades#product",
+      "name": "Myco Medical Glassvan Scalpel Blades",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pflwr.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFLWR",
+      "brand": {
+        "@type": "Brand",
+        "name": "Myco Medical"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/myco-medical-nbsp-glassvan-reg-scalpel-blades",
+        "price": "24.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "url": "https://www.safcodental.com/product/myco-medical-nbsp-glassvan-reg-scalpel-blades#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "Myco Medical TechnoCut Disposable Scalpels",
+    "brand": "Myco Medical",
+    "sku": "PFLXA",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/myco-medical-technocut-reg-disposable-scalpels#product",
+    "price": 8.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pflxa.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956076Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/myco-medical-technocut-reg-disposable-scalpels#product",
+      "name": "Myco Medical TechnoCut Disposable Scalpels",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pflxa.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFLXA",
+      "brand": {
+        "@type": "Brand",
+        "name": "Myco Medical"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/myco-medical-technocut-reg-disposable-scalpels",
+        "price": "8.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "url": "https://www.safcodental.com/product/myco-medical-technocut-reg-disposable-scalpels#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "R.T.R.+ Syringe",
+    "brand": "Septodont",
+    "sku": "PFWRU",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/r-t-r-syringe#product",
+    "price": 152.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pfwru.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956321Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/r-t-r-syringe#product",
+      "name": "R.T.R.+ Syringe",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pfwru.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFWRU",
+      "brand": {
+        "@type": "Brand",
+        "name": "Septodont"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/r-t-r-syringe",
+        "price": "152.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 5,
+        "reviewCount": 1
+      },
+      "url": "https://www.safcodental.com/product/r-t-r-syringe#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "R.T.R. Membrane",
+    "brand": "Septodont",
+    "sku": "PFWRX",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/r-t-r-membrane#product",
+    "price": 108.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pfwrx.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956228Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/r-t-r-membrane#product",
+      "name": "R.T.R. Membrane",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pfwrx.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFWRX",
+      "brand": {
+        "@type": "Brand",
+        "name": "Septodont"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/r-t-r-membrane",
+        "price": "108.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "url": "https://www.safcodental.com/product/r-t-r-membrane#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  },
+  {
+    "name": "DentalProX VeraGraft Dental Powder",
+    "brand": "DentalProX",
+    "sku": "PFWVG",
+    "category_hierarchy": [
+      "Sutures Surgical Products"
+    ],
+    "url": "https://www.safcodental.com/product/dentalprox-veragraft-trade-dental-powder#product",
+    "price": 28.99,
+    "currency": "USD",
+    "unit_pack_size": null,
+    "availability": "https://schema.org/InStock",
+    "description": null,
+    "specifications": {},
+    "image_urls": [
+      "https://www.safcodental.com/media/catalog/product/p/f/pfwvg.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+    ],
+    "alternative_products": [],
+    "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+    "extraction_method": "json-ld",
+    "extracted_at": "2026-08-17T23:03:48.956134Z",
+    "raw_data": {
+      "@type": "Product",
+      "@id": "https://www.safcodental.com/product/dentalprox-veragraft-trade-dental-powder#product",
+      "name": "DentalProX VeraGraft Dental Powder",
+      "image": [
+        "https://www.safcodental.com/media/catalog/product/p/f/pfwvg.jpg?width=265&height=265&canvas=265,265&optimize=medium&fit=bounds"
+      ],
+      "description": "",
+      "sku": "PFWVG",
+      "brand": {
+        "@type": "Brand",
+        "name": "DentalProX"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.safcodental.com/product/dentalprox-veragraft-trade-dental-powder",
+        "price": "28.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.safcodental.com/#organization",
+          "name": "Safco Dental Supply LLC",
+          "url": "https://www.safcodental.com"
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://www.safcodental.com/return-policy"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 14.95,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "gtin13": "",
+      "category": "Sutures & surgical products",
+      "url": "https://www.safcodental.com/product/dentalprox-veragraft-trade-dental-powder#product",
+      "source_url": "https://www.safcodental.com/catalog/sutures-surgical-products",
+      "extraction_method": "json-ld"
+    }
+  }
+]

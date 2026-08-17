@@ -1,0 +1,26 @@
+{
+  "generated_from": "data/products.json",
+  "product_count": 15,
+  "category_counts": {
+    "Gloves": 8,
+    "Sutures Surgical Products": 7
+  },
+  "duplicate_skus": 0,
+  "missing_field_counts": {
+    "name": 0,
+    "brand": 0,
+    "sku": 0,
+    "url": 0,
+    "price": 0,
+    "description": 11,
+    "availability": 0,
+    "image_urls": 0
+  },
+  "extraction_methods": {
+    "json-ld": 15
+  },
+  "crawl_result": {
+    "failed_urls": 0,
+    "products_persisted": 15
+  }
+}

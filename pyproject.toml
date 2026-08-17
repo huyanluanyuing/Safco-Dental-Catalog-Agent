@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safco-catalog-agent"
+version = "0.1.0"
+description = "A LangGraph-based Safco Dental product catalog extraction prototype"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "google-genai>=1.0",
+    "httpx>=0.27",
+    "langgraph>=0.2",
+    "langgraph-checkpoint-sqlite>=2.0",
+    "lxml>=5.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[project.scripts]
+safco-agent = "safco_agent.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+
