@@ -137,22 +137,6 @@ Each product record contains:
 - LangGraph checkpoints are stored in `data/checkpoints.db`.
 - Crawl limits prevent accidental full-site crawling during the POC.
 
-## Limitations
-
-- The current extractor is tailored to Safco's current HTML and JSON-LD patterns.
-- The POC does not implement browser interaction for every possible JavaScript-only page.
-- Product variations may be represented as separate records or as incomplete parent records depending on the source markup.
-- Public prices and availability can differ by account, region, or session.
-- The Gemini fallback is intentionally conservative and is not used to repair every partial record.
-
-## Production scaling path
-
-1. Store crawl jobs, URL queues, raw pages, and normalized products in managed services.
-2. Replace the local SQLite checkpoint with a shared queue and distributed worker execution.
-3. Add robots.txt policy checks, domain-specific rate limits, proxy management, and browser workers for JavaScript-heavy pages.
-4. Version extraction schemas and selector rules so changes can be rolled out and audited.
-5. Add dead-letter queues for repeated failures and scheduled re-crawls based on product change frequency.
-6. Move Gemini calls behind a budgeted, observable extraction service with caching and structured-output validation.
 
 ## Data-quality monitoring
 
